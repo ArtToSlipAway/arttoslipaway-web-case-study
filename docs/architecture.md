@@ -1,5 +1,7 @@
 # Architecture
 
+**English** | [Русский](architecture.ru.md)
+
 ## High-level structure
 
 Public website → Nginx → FastAPI → PostgreSQL / CRM / client cabinet / Telegram / AI workflows / content workflow.
