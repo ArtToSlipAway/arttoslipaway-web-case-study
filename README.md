@@ -1,5 +1,9 @@
 # ArtToSlipAway — Web Platform Case Study
 
+**English** | [Русский](README.ru.md)
+
+[Public project catalog](https://github.com/ArtToSlipAway/ArtToSlipAway/blob/main/case-catalog.en.md)
+
 Public case study for the ArtToSlipAway tattoo and art studio web platform.
 
 The production source code, infrastructure configuration, credentials, customer data and internal integrations are kept in a private repository.
